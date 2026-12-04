@@ -3,6 +3,8 @@
 -   [broker](modules/broker/)
     -   [rabbitmq](modules/broker/rabbitmq/)
 -   [cloud](modules/cloud/)
+    -   [aws](modules/cloud/aws/)
+        -   [eks](modules/cloud/aws/eks/)
     -   [grafana](modules/cloud/grafana/)
         -   [cloud](modules/cloud/grafana/cloud/)
 -   [collector](modules/collector/)
